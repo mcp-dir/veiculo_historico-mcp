@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/veiculo_historico-mcp",
+  "title": "Histórico Veicular Nacional",
+  "description": "History of vehicles linked to a CPF or CNPJ nationwide. Platform-hosted, no credentials, pay per que",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/veiculo_historico-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_veiculo_historico"
+    }
+  ]
+}
